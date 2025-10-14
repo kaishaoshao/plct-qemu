@@ -1,0 +1,23 @@
+{
+    "files.associations": {
+        "array": "c",
+        "compare": "c",
+        "functional": "c",
+        "ratio": "c",
+        "tuple": "c",
+        "type_traits": "c",
+        "utility": "c",
+        "variant": "c",
+        "__functional_base": "c",
+        "__functional_base_03": "c",
+        "__tuple": "c",
+        "algorithm": "c",
+        "atomic": "c",
+        "chrono": "c",
+        "limits": "c",
+        "memory": "c",
+        "random": "c",
+        "*.inc": "c",
+        "nuclei_u.h": "c"
+    }
+}
