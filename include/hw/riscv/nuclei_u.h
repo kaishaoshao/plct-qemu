@@ -2,6 +2,7 @@
 #define HW_NUCLEI_U_H
 
 #include "hw/sysbus.h"
+#include "hw/riscv/riscv_hart.h"
 
 #define TYPE_NUCLEI_U_SOC "riscv.nuclei.u.soc"
 #define NUCLEI_U_SOC(obj) \ 
@@ -12,6 +13,7 @@ typedef struct NucLeiUSocState {
     DeviceState parent_obj;
 
     // <public>
+    RISCVHartArrayState cpus;
 
 } NucLeiUSocState;
 
@@ -26,5 +28,7 @@ typedef struct NucLeiUState {
     // <public>
     NucLeiUSocState soc;
 } NucLeiUState;
+
+#define NUCLEI_U_CPU TYPE_RISCV_CPU_NUCLEI_UX600
 
 #endif // HW_NUCLEI_U_H
